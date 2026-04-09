@@ -1,0 +1,15 @@
+--- User Info ---
+Name: mujtaba
+Age: 69
+Weight: 69.0
+Goal: mota hona hai
+
+--- Workouts ---
+gora chikna | Duration: 70 mins | Calories Burned: 595.0
+
+--- Diet Entries ---
+Food: aloo  | Calories: 222.0
+
+Total Burned: 595.0
+Total Consumed: 222.0
+Net Calories: -373.0
